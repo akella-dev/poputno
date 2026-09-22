@@ -1,0 +1,72 @@
+Лицензия на исходный код «Попутно»
+Copyright (c) 2026 akella. Все права защищены.
+
+Исходный код опубликован для ознакомления, изучения и проверки. Это не
+лицензия открытого исходного кода: ниже перечислено ровно то, что разрешено.
+
+РАЗРЕШАЕТСЯ
+
+1. Читать и изучать исходный код.
+2. Клонировать репозиторий и запускать проект локально — чтобы ознакомиться с
+   ним, проверить его работу или использовать в учебных целях.
+3. Цитировать фрагменты кода в учебных и исследовательских материалах со
+   ссылкой на этот репозиторий.
+
+НЕ РАЗРЕШАЕТСЯ без письменного разрешения правообладателя
+
+1. Любое коммерческое использование, целиком или частями.
+2. Публичное развёртывание сервиса и предоставление его другим людям —
+   платно или бесплатно.
+3. Распространение копий, изменённых или неизменённых, и производных работ.
+
+ОТКАЗ ОТ ГАРАНТИЙ
+
+Программа предоставляется «как есть», без каких-либо гарантий, явных или
+подразумеваемых, включая гарантии пригодности для конкретной цели. Автор не
+несёт ответственности за любой ущерб, связанный с её использованием.
+
+ЧУЖИЕ ПРАВА
+
+Эта лицензия распространяется только на исходный код проекта. Сторонние
+библиотеки сохраняют свои лицензии. Данные OpenStreetMap, которые проект
+загружает при установке, распространяются по лицензии ODbL
+(https://www.openstreetmap.org/copyright).
+
+По вопросам использования: akella.app@proton.me
+
+--------------------------------------------------------------------------
+
+Poputno Source Code License
+Copyright (c) 2026 akella. All rights reserved.
+
+The source code is published for reading, study and review. This is not an
+open source license: the permissions granted are listed below in full.
+
+YOU MAY
+
+1. Read and study the source code.
+2. Clone the repository and run the project locally — to review it, check how
+   it works, or use it for educational purposes.
+3. Quote fragments of the code in educational or research materials with a
+   link to this repository.
+
+YOU MAY NOT, without the copyright holder's written permission
+
+1. Use the software commercially, in whole or in part.
+2. Deploy the service publicly or make it available to other people, whether
+   for a fee or free of charge.
+3. Distribute copies, modified or unmodified, or derivative works.
+
+NO WARRANTY
+
+The software is provided "as is", without warranty of any kind, express or
+implied, including the warranties of fitness for a particular purpose. The
+author is not liable for any damages arising from its use.
+
+THIRD-PARTY RIGHTS
+
+This license covers the project's own source code only. Third-party libraries
+keep their own licenses. OpenStreetMap data, downloaded by the project during
+setup, is licensed under ODbL (https://www.openstreetmap.org/copyright).
+
+Licensing enquiries: akella.app@proton.me
