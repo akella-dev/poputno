@@ -1,0 +1,11 @@
+# Сборка и зависимости
+.next/
+node_modules/
+out/
+build/
+coverage/
+
+# Lock-файлы и сгенерированное
+yarn.lock
+package-lock.json
+next-env.d.ts

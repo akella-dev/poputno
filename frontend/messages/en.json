@@ -1,0 +1,1332 @@
+{
+    "format": {
+        "today": "today",
+        "tomorrow": "tomorrow",
+        "seats": "{count, plural, one {# seat} other {# seats}}",
+        "minutes": "{m} min",
+        "hours": "{h} h",
+        "hoursMinutes": "{h} h {m} min",
+        "meters": "{value} m",
+        "kilometers": "{value} km",
+        "kilobytes": "{value} KB",
+        "megabytes": "{value} MB"
+    },
+    "labels": {
+        "fuel": {
+            "ai92": "Petrol 92",
+            "ai95": "Petrol 95",
+            "diesel": "Diesel",
+            "lpg": "LPG",
+            "electric": "Electric"
+        },
+        "stop": {
+            "door": "Your point",
+            "fuel": "Fuel station",
+            "bus_stop": "Bus stop",
+            "parking": "Parking",
+            "rest_area": "Rest area"
+        },
+        "pref": {
+            "chat": {
+                "quiet": "I like quiet",
+                "normal": "Happy to chat",
+                "talkative": "Chatterbox"
+            },
+            "music": {
+                "no": "No music",
+                "quiet": "Quiet music",
+                "yes": "Music on"
+            },
+            "smoking": {
+                "no": "No smoking",
+                "yes": "I smoke on the way"
+            },
+            "pets": {
+                "no": "No pets",
+                "yes": "Pets welcome"
+            }
+        }
+    },
+    "errors": {
+        "unavailable": "The service is temporarily unavailable",
+        "network": "Could not reach the server. Check your connection and try again."
+    },
+    "meta": {
+        "title": "Poputno — rides that pass right by you",
+        "template": "%s · Poputno",
+        "description": "Ride sharing along the route, not just between cities: we find drivers passing by, pick a convenient pickup point and calculate a fair price."
+    },
+    "pages": {
+        "offer": "Offer a ride",
+        "messages": "Messages",
+        "register": "Sign up",
+        "search": "Find a ride",
+        "profile": "Profile",
+        "live": "Live trip",
+        "demand": "Demand map",
+        "trip": "Trip",
+        "login": "Sign in",
+        "share": "Where I am",
+        "myTrips": "My trips",
+        "myBookings": "My bookings",
+        "myRequests": "Ride requests",
+        "myCars": "My cars",
+        "myProfile": "Profile and safety",
+        "notFound": "Page not found",
+        "searchDescription": "Search for rides along the route: we find drivers who pass by you, show the driver’s detour and a fair price for your part of the trip.",
+        "demandDescription": "Rideshare demand map: where passengers are waiting for a car and which routes lack free seats.",
+        "homeDescription": "Ride sharing along the route, not just between cities: we find drivers passing by, pick a convenient pickup point and calculate a fair price.",
+        "admin": "Admin"
+    },
+    "myTrips": {
+        "new": "New trip",
+        "emptyUpcoming": "No upcoming trips",
+        "emptyPast": "No past trips yet",
+        "emptyText": "Publish your route and passengers along the way will find you.",
+        "offer": "Offer a ride",
+        "occupancy": "{taken} of {total} taken, {free} free",
+        "pending": "{count} awaiting reply"
+    },
+    "myBookings": {
+        "empty": "No bookings yet",
+        "emptyText": "Find a driver who passes by you.",
+        "find": "Find a ride",
+        "details": "driver {driver} · trip {route}",
+        "leg": "leg {leg} of a trip with a transfer",
+        "onTheWay": "on the way since {time}"
+    },
+    "myRequests": {
+        "intro": "A request is your offer to drivers: they see it on their own route when looking for passengers. As soon as somebody is going your way, you get a notification and an email with a ready pickup point.",
+        "empty": "No requests",
+        "emptyText": "Leave a request and drivers routing past you will see it.",
+        "toSearch": "Go to search",
+        "window": "{day}, {from} to {to}",
+        "status": {
+            "open": "Waiting for a driver",
+            "closed": "Closed",
+            "expired": "Expired"
+        },
+        "close": "Close request",
+        "found": "Rides found:",
+        "match": "{driver}, departs {time}",
+        "detour": "detour {detour}",
+        "comment": "Your note: {text}",
+        "estimate": "guide {price}",
+        "invited": "the driver invited you",
+        "newRequest": "Leave a request"
+    },
+    "myCars": {
+        "add": "Add a car",
+        "empty": "No cars",
+        "emptyText": "Add a car to publish trips: its fuel consumption sets the fair seat price.",
+        "spec": "{fuel}, {consumption} per 100 km",
+        "edit": "Edit",
+        "remove": "Delete"
+    },
+    "myProfile": {
+        "saved": "Profile saved",
+        "about": "About me",
+        "name": "Name",
+        "phone": "Phone",
+        "phoneHint": "Visible only after a booking is confirmed",
+        "birthYear": "Year of birth",
+        "bio": "A few words about you",
+        "bioPlaceholder": "Where I usually travel, what matters on the road",
+        "onTrip": "On the road",
+        "contacts": "Trusted contacts",
+        "contactsHint": "If you press SOS during a trip, they get an email with a live link to the car and your last location. Up to three people.",
+        "removeContact": "Remove contact",
+        "addContact": "Add contact",
+        "save": "Save profile"
+    },
+    "meNav": {
+        "driver": "As driver",
+        "passenger": "As passenger",
+        "requests": "Requests",
+        "cars": "Cars",
+        "profile": "Profile",
+        "stats": "{driver, plural, one {# trip} other {# trips}} as driver · {passenger} as passenger"
+    },
+    "scope": {
+        "upcoming": "Upcoming",
+        "past": "Past"
+    },
+    "common": {
+        "close": "Close",
+        "loading": "Loading",
+        "open": "Open",
+        "newcomer": "newcomer"
+    },
+    "brand": {
+        "lead": "Poput",
+        "accent": "no",
+        "name": "Poputno"
+    },
+    "footer": {
+        "tagline": "shared rides along the way",
+        "credits": "Course project · map © <osm>OpenStreetMap</osm> contributors, tiles by OpenFreeMap · routing by Valhalla · forecast by Open-Meteo"
+    },
+    "header": {
+        "nav": {
+            "search": "Find",
+            "offer": "Offer",
+            "demand": "Demand map"
+        },
+        "menu": "Menu",
+        "language": "Language",
+        "messages": "Messages",
+        "notifications": "Notifications",
+        "unread": "{count} new",
+        "quiet": "Nothing yet",
+        "signIn": "Sign in",
+        "signUp": "Sign up",
+        "signOut": "Sign out",
+        "myTrips": "My trips",
+        "myBookings": "My bookings",
+        "myRequests": "Ride requests",
+        "myProfile": "Profile and safety",
+        "myCars": "My cars"
+    },
+    "theme": {
+        "label": "Colour theme",
+        "title": "Theme",
+        "light": "Light",
+        "dark": "Dark",
+        "system": "System",
+        "lightShort": "Light",
+        "darkShort": "Dark",
+        "systemShort": "System"
+    },
+    "home": {
+        "badge": "Central & Northwest Russia · new regions follow the demand",
+        "title": "Rides that <accent>pass right by you</accent>",
+        "lead": "Not just city to city: we search along the actual route, pick a convenient place to get in and calculate a fair price for your part of the trip.",
+        "featuresTitle": "Seven reasons to ride with Poputno",
+        "featuresLead": "Everything that matters on the road, right on the map: from the pickup point to the weather on the highway.",
+        "features": {
+            "route": {
+                "title": "Search along the route, not between cities",
+                "text": "Live in a village by the highway? We find drivers who pass by and honestly show how many minutes of detour they will make for you."
+            },
+            "pickup": {
+                "title": "Smart pickup point",
+                "text": "A fuel station, bus stop or rest area where a car can legally stop: the least detour for the driver and the shortest walk for you."
+            },
+            "price": {
+                "title": "Fair price",
+                "text": "Fuel consumption × fuel price + toll roads, split equally among everyone in the car. Ride half the way, pay for half the way."
+            },
+            "transfers": {
+                "title": "Trips with a transfer",
+                "text": "No direct ride? We join two through a common city, using the same algorithm as public transport planners."
+            },
+            "demand": {
+                "title": "Requests and demand map",
+                "text": "Leave a request and we will notify you as soon as a driver is going your way. Drivers see where passengers are waiting."
+            },
+            "live": {
+                "title": "Live trip",
+                "text": "The car on the map in real time, time until pickup, a “where I am” link for your family and an SOS button."
+            },
+            "weather": {
+                "title": "Weather along the route",
+                "text": "A forecast for every section at the time you pass it, black ice warnings and a hint on the best time to leave."
+            }
+        },
+        "popularTitle": "Popular routes",
+        "popularLead": "Based on trips published for the coming week",
+        "demandMap": "Demand map",
+        "driverTitle": "Driving? Take passengers along",
+        "driverLead": "Enter your route and we will calculate a fair seat price, show demand along the way and the weather on the road. Passengers will find a convenient pickup point themselves.",
+        "driverCta": "Offer a ride",
+        "stats": {
+            "trips": "{count, plural, one {upcoming trip} other {upcoming trips}}",
+            "seats": "{count, plural, one {free seat} other {free seats}}",
+            "cities": "{count, plural, one {city on the way} other {cities on the way}}",
+            "requests": "{count, plural, one {waiting for a ride} other {waiting for a ride}}"
+        },
+        "popularItem": "{count, plural, one {# trip} other {# trips}} this week · from {price}",
+        "areaTitle": "Where we drive",
+        "areaLead": "The Central and North-Western districts: from Kaliningrad and Pskov to Vorkuta, from Arkhangelsk to Belgorod. Inside this border you get route search, cost sharing and pickups along the way.",
+        "areaNext": "More to come. A new region goes live once demand builds up there — the demand map shows where it is missing.",
+        "areaCta": "See the demand",
+        "areaBadge": "{count, plural, one {# region} other {# regions}}",
+        "safetyTitle": "Safety on the road",
+        "safetyLead": "What the service does to keep a ride with a stranger calm.",
+        "safety": {
+            "profile": {
+                "title": "Profile and reviews",
+                "text": "Name, year of birth, car and ratings from past trips. Reviews come from people who actually shared the ride, not from strangers."
+            },
+            "live": {
+                "title": "Your family can follow the ride",
+                "text": "The car on the map in real time, a “where I am” link for your family and an SOS button — the alert goes to the people on duty."
+            },
+            "chat": {
+                "title": "Chat stays inside the service",
+                "text": "No need to share your phone number. Files are served with an access check, and the geotag is stripped from photos."
+            },
+            "price": {
+                "title": "Price and order are not for sale",
+                "text": "The server calculates the cost from consumption and fuel; nobody can charge above it. There are no bids, surcharges or tips for a seat."
+            }
+        },
+        "upcomingTitle": "Upcoming trips",
+        "upcomingLead": "Published and waiting for passengers right now",
+        "upcomingCta": "Search along a route",
+        "upcomingSeats": "{count, plural, one {# free seat} other {# free seats}}",
+        "faqTitle": "Frequent questions",
+        "faq": {
+            "price": {
+                "q": "What does a ride cost and do you take a cut?",
+                "a": "The service calculates the price: fuel consumption × fuel price + toll roads, split equally among everyone in the car. Nothing is added on top — no money moves inside the service, passengers settle with the driver themselves."
+            },
+            "sharing": {
+                "q": "Is this paid transport?",
+                "a": "No. The driver is going their own way and shares the costs with passengers. That is why there are no bids, surcharges or tips for a seat, and the order in the results depends on the detour and the shared part of the way, not on who pays more."
+            },
+            "regions": {
+                "q": "Which regions do you cover?",
+                "a": "The Central and North-Western districts: from Kaliningrad and Pskov to Vorkuta, from Arkhangelsk to Belgorod. New regions open where demand builds up — the demand map shows where it is missing."
+            },
+            "account": {
+                "q": "Do I need an account to browse trips?",
+                "a": "No: search, prices and route pages are open to everyone. You sign in to book a seat, publish a trip or message a driver."
+            },
+            "cancelled": {
+                "q": "What if the driver cancels the trip?",
+                "a": "You get a notification and an email, and the booking closes by itself. From there: nearby days, an option with a transfer or a request — we will tell you as soon as another driver goes your way."
+            },
+            "route": {
+                "q": "Where do routes, times and weather come from?",
+                "a": "The route and travel time are built by an open-source engine on OpenStreetMap data, the weather along the way comes from Open-Meteo, and the price is calculated by the server from consumption and fuel prices. So everything follows the real road, not a straight line."
+            }
+        }
+    },
+    "notFound": {
+        "title": "This page is not on the map",
+        "text": "The link may be outdated. Start with a search and we will find a ride along your way.",
+        "search": "Find a ride",
+        "home": "Home",
+        "demand": "Demand map"
+    },
+    "place": {
+        "myLocation": "My location",
+        "searching": "Searching…",
+        "nothing": "Nothing found",
+        "when": "When",
+        "fewer": "Fewer",
+        "more": "More",
+        "nothingHint": "We drive across Central and North-Western Russia for now — new regions are coming."
+    },
+    "stop": {
+        "transitTo": "~{time} by public transport to the point",
+        "transitFrom": "~{time} by public transport from the point",
+        "walk": "{time} on foot",
+        "near": "near {place}"
+    },
+    "searchForm": {
+        "from": "From — city, village or address",
+        "to": "To",
+        "swap": "Swap",
+        "submit": "Search"
+    },
+    "search": {
+        "title": "Find a ride",
+        "intro": "Enter a village by the highway or an exact address: we look for drivers who pass by, not only those who start in your city.",
+        "searching": "searching…",
+        "direct": "{count, plural, one {# direct option} other {# direct options}}",
+        "day": "day",
+        "emptyTitle": "No direct rides on this day",
+        "emptyText": "Check the options with a transfer below or the neighbouring days, or leave a request: we will let you know as soon as a driver passes by.",
+        "nextDay": "Next day",
+        "withTransfer": "With a transfer",
+        "joining": "joining trips…",
+        "requestHint": "Time doesn’t suit you? Leave a request and we will send you a new trip.",
+        "request": "Request"
+    },
+    "searchIntro": {
+        "stepsTitle": "How it works",
+        "step": "Step {index}",
+        "passengerSteps": {
+            "route": {
+                "title": "Enter your points and day",
+                "text": "A city is not required: a village by the highway or an exact address works too. We look for drivers who pass by, not only for those starting where you are."
+            },
+            "pick": {
+                "title": "Pick a ride",
+                "text": "Each one shows the price of your leg, travel time, the driver's detour and a convenient place to get in. No direct ride — we show one with a transfer."
+            },
+            "confirm": {
+                "title": "Wait for confirmation",
+                "text": "The driver confirms the booking; the answer arrives as a notification and an email. On the day of the trip the car is on the map and the time to pickup updates live."
+            }
+        },
+        "driverSteps": {
+            "route": {
+                "title": "Enter your route",
+                "text": "Publishing is not required: the route is drafted right away, and the service calculates the detour to every passenger."
+            },
+            "see": {
+                "title": "See who is waiting on the way",
+                "text": "Requests are ordered by detour, shared distance, flexibility in time and reputation. A place in the list cannot be bought."
+            },
+            "invite": {
+                "title": "Invite them to your ride",
+                "text": "The invitation lands in the passenger's notifications. The seat price is calculated exactly as for a regular booking — from consumption and fuel."
+            }
+        },
+        "passengerBanner": {
+            "title": "No ride on the day you need?",
+            "text": "Leave a request: it appears on the demand map, and you get a notification as soon as a driver goes your way. Driving yourself — publish a trip and take passengers along.",
+            "cta": "Leave a request",
+            "alt": "Publish a trip"
+        },
+        "driverBanner": {
+            "title": "Publish a trip and you will show up in search",
+            "text": "We calculate a fair seat price, show demand along the way and the weather on the road, and passengers find a convenient pickup point themselves.",
+            "cta": "Offer a ride",
+            "alt": "Demand map"
+        },
+        "faqTitle": "Frequent questions",
+        "faq": {
+            "route": {
+                "q": "How is this different from a city-to-city search?",
+                "a": "We search along the geometry of the route: if a driver passes by your village or exit, the trip shows up. That is why there are more matching options than in a list of two cities."
+            },
+            "price": {
+                "q": "What does a ride cost and who sets the price?",
+                "a": "The service calculates it: fuel consumption × fuel price + toll roads, split equally among everyone in the car. Ride half the way, pay for half the way. A driver cannot charge above that, and no money moves inside the service — you settle between yourselves."
+            },
+            "pickup": {
+                "q": "Where exactly will I be picked up?",
+                "a": "The service picks a place where a car can legally stop: a fuel station, a bus stop or a rest area. You walk less and the driver detours less. The point and the time are visible before you book."
+            },
+            "transfer": {
+                "q": "What if there is no direct ride?",
+                "a": "We show an option with a transfer, joining two trips through a common city. If there is none, leave a request: you get a notification as soon as a driver goes your way."
+            },
+            "confirm": {
+                "q": "How do I know the seat is mine?",
+                "a": "The driver confirms the booking. The answer arrives in your notifications and by email in your language, and on the day of the trip the page shows the car on the map and the time to pickup."
+            },
+            "cancel": {
+                "q": "Can I cancel a booking?",
+                "a": "Yes, in “My bookings”. The seat returns to the trip right away and the driver gets a notification. There are no fees or penalties."
+            },
+            "detour": {
+                "q": "How far will I go off my route?",
+                "a": "The service calculates the detour to every passenger in minutes and never offers the ones who do not fit your limit — you set it when publishing the trip."
+            },
+            "seatPrice": {
+                "q": "How is the seat price calculated?",
+                "a": "Your car's consumption × fuel price + toll roads, split equally among everyone in the car. This is cost sharing, not earnings: charging above the calculation is not possible."
+            },
+            "order": {
+                "q": "Who ends up higher in the list of requests?",
+                "a": "Whoever needs the smallest detour, shares the longest part of the way and is the most flexible in time; reputation counts too. A place in the list is not for sale."
+            },
+            "draft": {
+                "q": "Do I have to publish a trip to see passengers?",
+                "a": "No, the route is drafted right here. Publishing is only needed to invite a passenger into your car."
+            }
+        }
+    },
+    "match": {
+        "detourIncluded": "incl. {price} for the detour",
+        "onTheWay": "on the way:",
+        "noDetour": "no detour",
+        "detour": "driver detour {time}",
+        "segment": "{distance} of your way"
+    },
+    "journey": {
+        "transfers": "{count, plural, one {# transfer} other {# transfers}}: {hubs}",
+        "wait": "transfer, wait {time}"
+    },
+    "request": {
+        "saved": "Request saved",
+        "savedText": "We will send a notification and an email as soon as a driver is going your way.",
+        "trigger": "Notify me when available",
+        "title": "Ride request",
+        "description": "{from} → {to}, {day}. When a driver publishes a trip passing by you, you will get a notification with a ready pickup point.",
+        "notBefore": "Not before",
+        "notAfter": "Not after",
+        "signInHint": "Sign in to receive notifications.",
+        "save": "Save request",
+        "signIn": "Sign in"
+    },
+    "map": {
+        "pickup": "Pickup · {label}",
+        "dropoff": "Drop-off · {label}",
+        "transfer": "Transfer",
+        "failed": "The map didn’t load. Check your internet connection.",
+        "demo": "demo"
+    },
+    "trip": {
+        "notFound": "Trip not found",
+        "loadFailed": "Could not load the trip",
+        "notFoundText": "It may have been deleted or the link is outdated.",
+        "toSearch": "Go to search",
+        "back": "Back to results",
+        "toll": "{distance} on toll roads",
+        "notOnWay": "This trip is not on your way",
+        "notOnWayText": "The driver doesn’t pass near your points or the detour is longer than they are ready to make. Go back to the results: only suitable options are there.",
+        "wantToGo": "Want to go?",
+        "wantToGoText": "Find this trip through search with your own points and we will work out where to get in and how much it costs.",
+        "home": "Home",
+        "metaTitle": "{from} → {to}, {when}",
+        "metaDescription": "Trip {from} → {to} on {when}: {price} ₽ per seat, {seats, plural, one {# seat} other {# seats}} available. We pick a pickup point along the way, the price is based on fuel costs."
+    },
+    "price": {
+        "title": "Fair price",
+        "hint": "Ride sharing means splitting costs, not making money. The driver can’t set a price above the cap: trip costs are shared by everyone in the car, including the driver.",
+        "litres": "l",
+        "kwh": "kWh",
+        "fuel": "Fuel: {used} {unit} × {price} ({fuel}, {consumption} {unit}/100 km)",
+        "toll": "Toll roads: {km} km",
+        "total": "Cost of the whole trip",
+        "split": "Split by {parts}: {seats, plural, one {# passenger} other {# passengers}} + driver",
+        "driverPrice": "Driver’s price per seat for the whole way",
+        "share": "Your part is {percent}% of the way",
+        "detour": "Detour for you, at cost",
+        "result": "{seats, plural, =1 {Total} other {Total for # seats}}, rounded to 10 ₽"
+    },
+    "status": {
+        "trip": {
+            "published": "Open for booking",
+            "in_progress": "On the way",
+            "completed": "Completed",
+            "cancelled": "Cancelled"
+        },
+        "booking": {
+            "pending": "Awaiting confirmation",
+            "confirmed": "Confirmed",
+            "rejected": "Declined",
+            "cancelled": "Cancelled",
+            "completed": "Trip completed"
+        }
+    },
+    "timeline": {
+        "title": "Route",
+        "departure": "departure",
+        "pickup": "pickup",
+        "dropoff": "drop-off",
+        "arrival": "arrival",
+        "through": "Passes through:"
+    },
+    "booking": {
+        "booked": "Seat booked",
+        "bookedText": "The driver will pick you up. Details are in “My bookings”.",
+        "requested": "Request sent to the driver",
+        "requestedText": "You will get a notification as soon as the driver replies.",
+        "yourOption": "{day}, your option",
+        "noDetour": "The point is right on the route: no detour for the driver.",
+        "detour": "The driver will make a {time} detour for you.",
+        "arrive": "Arrival at {time}.",
+        "messagePlaceholder": "Message to the driver (optional): luggage, where to wait…",
+        "bookNow": "Book now",
+        "sendRequest": "Send a request to the driver",
+        "signInToBook": "Sign in to book",
+        "cancelled": "Booking cancelled",
+        "yours": "Your booking",
+        "whereIsCar": "Where is the car",
+        "messageDriver": "Message the driver",
+        "cancel": "Cancel booking"
+    },
+    "driver": {
+        "finished": "Trip completed. Rate your passengers",
+        "cancelled": "Trip cancelled, passengers have been notified",
+        "confirmed": "Passenger confirmed, route rebuilt",
+        "rejected": "Request declined",
+        "title": "You are the driver",
+        "free": "{free} free of {total}",
+        "start": "Start trip",
+        "live": "Live trip",
+        "finish": "Finish",
+        "cancel": "Cancel trip",
+        "cancelTitle": "Cancel the trip?",
+        "cancelText": "All passengers will get a notification and an email. This can’t be undone.",
+        "keep": "Keep the trip",
+        "noBookings": "No bookings yet. Passengers along the way will see the trip in search.",
+        "awaiting": "Awaiting your decision",
+        "detour": "detour {time}",
+        "quote": "“{text}”",
+        "accept": "Accept",
+        "reject": "Decline",
+        "chat": "Chat"
+    },
+    "review": {
+        "title": "How was the trip?",
+        "thanks": "Thanks for your review!",
+        "driver": "driver",
+        "passenger": "passenger",
+        "done": "Review submitted",
+        "rating": "Rating",
+        "placeholder": "A few words about the trip (optional)",
+        "send": "Send review"
+    },
+    "weather": {
+        "title": "Weather along the route",
+        "subtitle": "at the time you pass · Open-Meteo",
+        "danger": "Dangerous conditions on the route",
+        "caution": "Take care on the road",
+        "clear": "No hazards along the whole way."
+    },
+    "driverCard": {
+        "message": "Message",
+        "quote": "“{text}”"
+    },
+    "offer": {
+        "published": "Trip published",
+        "publishedText": "Passengers along the way can already see it in search. Matching requests will get a notification.",
+        "title": "Offer a ride",
+        "lead": "Passengers along the whole route will see it in search, even if they are not going to your city.",
+        "route": "Route",
+        "from": "Where are you leaving from",
+        "to": "Where are you going",
+        "fastest": "Fastest",
+        "option": "Option {n}",
+        "upTo": "up to {price}",
+        "toll": "toll {distance} · {price}",
+        "noToll": "no toll roads",
+        "fuel": "fuel {price}",
+        "demand": "looking for a ride on the way: {count}",
+        "when": "When",
+        "time": "Departure time",
+        "carAndSeats": "Car and passengers",
+        "carSpec": "{fuel}, {consumption} per 100 km",
+        "car": "Car",
+        "addCarHint": "Add a car: we need it to calculate a fair price.",
+        "add": "Add",
+        "seats": "Free seats: {seats}",
+        "detour": "Ready to make a detour: up to {minutes} min",
+        "detourHint": "The longer it is, the more passengers from villages near the highway will see your trip. The detour is paid by the passenger it is made for.",
+        "instant": "Instant booking, no confirmation needed",
+        "comment": "Comment: luggage, stops, pets…",
+        "seatPrice": "Seat price",
+        "cap": "fair cap {price}",
+        "priceExplain": "Costs of {total} (fuel {fuel}) are split by {parts}: {seats} and you. You can’t go above the cap: this is cost sharing, not a way to earn money. A passenger riding part of the way pays proportionally.",
+        "priceExplainToll": "Costs of {total} (fuel {fuel} + tolls {toll}) are split by {parts}: {seats} and you. You can’t go above the cap: this is cost sharing, not a way to earn money. A passenger riding part of the way pays proportionally.",
+        "publish": "Publish trip",
+        "needRoute": "Pick both points — we'll work out the route, the fuel and the fair price cap.",
+        "departures": "When to leave",
+        "departuresHint": "The dot rates risks along the whole route: green is calm, amber needs care, red is dangerous.",
+        "departuresBest": "The calmest departure is {time}.",
+        "needCar": "Pick a car: the seat price is worked out from its fuel use."
+    },
+    "carDialog": {
+        "updated": "Car updated",
+        "added": "Car added",
+        "editTitle": "Edit car",
+        "addTitle": "Add a car",
+        "description": "Fuel type and consumption are needed to calculate a fair seat price.",
+        "brand": "Make",
+        "model": "Model",
+        "color": "Colour",
+        "colorPlaceholder": "white",
+        "plate": "Number plate",
+        "fuel": "Fuel",
+        "consumption": "Consumption per 100 km",
+        "kwh": "kWh",
+        "litres": "litres",
+        "seats": "Passenger seats",
+        "save": "Save"
+    },
+    "auth": {
+        "loginTitle": "Welcome back",
+        "registerTitle": "Create an account",
+        "loginLead": "Sign in to book and publish trips",
+        "registerLead": "One account for both driving and riding",
+        "name": "Name",
+        "email": "Email",
+        "password": "Password",
+        "signIn": "Sign in",
+        "signUp": "Sign up",
+        "noAccount": "No account?",
+        "haveAccount": "Already have an account?",
+        "demo": "Demo accounts (password demo12345):",
+        "demoDriver": "Driver",
+        "demoPassenger": "Passenger",
+        "demoSupport": "Support",
+        "demoAdmin": "Admin"
+    },
+    "messages": {
+        "title": "Messages",
+        "empty": "No conversations yet. You can write to a driver from the trip page.",
+        "you": "You:",
+        "pick": "Pick a conversation",
+        "pickText": "Here are your chats with drivers and passengers for every trip.",
+        "back": "Back to chats",
+        "first": "Write first — for example, where it is easier to meet.",
+        "placeholder": "Message…",
+        "send": "Send",
+        "search": "Name or route",
+        "nothingFound": "Nothing found",
+        "upcoming": "Upcoming trips",
+        "archive": "Finished",
+        "role": {
+            "driver": "Driver",
+            "passenger": "Passenger"
+        },
+        "bookingStatus": {
+            "pending": "Booking awaits confirmation",
+            "confirmed": "Booking confirmed",
+            "rejected": "Booking rejected",
+            "completed": "Trip completed"
+        },
+        "pickup": "Pickup: {place}",
+        "openTrip": "Trip",
+        "openLive": "Track the car",
+        "typing": "typing…",
+        "unreadLine": "New messages",
+        "toBottom": "To the latest messages",
+        "photo": "Photo",
+        "file": "File",
+        "attach": "Attach a file",
+        "attachHint": "A photo or PDF up to {mb} MB",
+        "badType": "You can send a photo (JPEG, PNG, WebP) or a PDF document",
+        "tooLarge": "The file is larger than {mb} MB",
+        "removeFile": "Remove file",
+        "drop": "Drop it — we will send it to the chat",
+        "download": "Download",
+        "sending": "Sending…",
+        "imageAlt": "Chat attachment",
+        "quick": {
+            "where": "Where is it easier to meet?",
+            "time": "What time are you leaving?",
+            "luggage": "Can I bring a big bag?"
+        }
+    },
+    "userProfile": {
+        "notFound": "User not found.",
+        "age": "{age} years old",
+        "since": "with us since {year}",
+        "stats": "{driver, plural, one {# trip} other {# trips}} as driver · {passenger} as passenger",
+        "reviews": "Reviews",
+        "noReviews": "No reviews yet.",
+        "asDriver": "as a driver",
+        "asPassenger": "as a passenger"
+    },
+    "live": {
+        "sosFrom": "SOS from {name}",
+        "sosFromText": "A trip participant pressed the alarm button. If help is needed, call 112.",
+        "noGeo": "No access to geolocation",
+        "sosSent": "SOS signal sent",
+        "sosSentText": "An email with a link to the car was sent to {count, plural, one {# trusted contact} other {# trusted contacts}}. Emergency number: 112.",
+        "sosNoContacts": "You have no trusted contacts: add them in your profile. Emergency number: 112.",
+        "startFirst": "Start the trip first",
+        "failed": "Something went wrong",
+        "forbidden": "The live trip is available to the driver and passengers with a confirmed booking.",
+        "toTrip": "Back to the trip",
+        "yourPickup": "Your pickup",
+        "yourDropoff": "Your drop-off",
+        "back": "Back",
+        "notStartedDriver": "The trip hasn’t started yet. Start it and passengers will see the car on the map.",
+        "notStartedPassenger": "The driver hasn’t left yet. Departure at {time}.",
+        "waitingPoint": "Waiting for the first location from the driver…",
+        "nextPickup": "Pickup: {label}",
+        "nextDropoff": "Drop-off: {label}",
+        "here": "arrived",
+        "in": "in {time}",
+        "noStops": "No more stops",
+        "carAtPickup": "Car at your pickup point",
+        "arriving": "arriving",
+        "toDropoff": "Until your drop-off",
+        "toFinish": "Until arrival",
+        "late": "Running late",
+        "early": "Ahead of schedule",
+        "schedule": "Schedule",
+        "onTime": "on time",
+        "speed": "Speed",
+        "kmh": "{speed} km/h",
+        "offRoute": "The car is {km} km off the route, probably a detour.",
+        "participant": "You are viewing the trip as a participant.",
+        "shareLink": "Link for family",
+        "sosTitle": "Send an SOS signal?",
+        "sosText": "The trusted contacts from your profile will get an email with your location and a live link to the car. If you are in danger, call 112 right away.",
+        "cancel": "Cancel",
+        "sendSos": "Send SOS",
+        "follow": "Follow",
+        "start": "Start trip",
+        "shareLocation": "Share my location",
+        "noGeoSupport": "This browser can’t determine location",
+        "demo": "Demo mode: the car drives along the route by itself",
+        "stop": "Stop",
+        "go": "Go",
+        "finish": "Finish trip",
+        "shareTitle": "“Where I am” link",
+        "shareText": "With it your family can see the car on the map in real time, no sign-up needed. The link stops working 6 hours after arrival.",
+        "copy": "Copy",
+        "copied": "Link copied"
+    },
+    "share": {
+        "invalid": "The link is invalid or has expired.",
+        "sharing": "<b>{name}</b> is sharing a trip: {route}",
+        "car": "{car}, driver {driver}",
+        "times": "departure {day} at {departure}, planned arrival {arrival}",
+        "eta": "≈ {time} until arrival",
+        "notStarted": "The trip hasn’t started yet. The car will appear on the map as soon as the driver sets off."
+    },
+    "demand": {
+        "title": "Demand map",
+        "lead": "Open passenger requests: where people are waiting, where they are heading and which routes lack seats. Pick a route — from there you can go straight to the passengers or publish a trip.",
+        "period": {
+            "1": "day",
+            "3": "3 days",
+            "7": "week",
+            "14": "2 weeks"
+        },
+        "deficit": "not enough seats",
+        "enough": "enough seats",
+        "empty": "No requests for these dates.",
+        "flow": "{demand} wanted · {supply} free in trips",
+        "offer": "Offer a ride where it’s needed",
+        "requests": "{count, plural, one {# request} other {# requests}}",
+        "fromHere": "looking for a ride from here",
+        "flowShort": "{demand} wanted · {supply} free",
+        "missing": "{seats} short",
+        "seatsEnough": "enough seats",
+        "home": "Home",
+        "daysTitle": "When they are waiting",
+        "requestsSeats": "{seats} wanted",
+        "legendWidth": "arc width — how many seats are wanted",
+        "summary": "{seats} wanted across {directions, plural, one {# route} other {# routes}}",
+        "onlyDeficit": "Short · {count}",
+        "allDirections": "All",
+        "noDeficit": "Every route has enough seats right now — showing all of them.",
+        "emptyHint": "Try another day or a longer period.",
+        "mineTitle": "Along your trips",
+        "mineWaiting": "{count, plural, one {# waiting} other {# waiting}}",
+        "actionSearch": "See passengers",
+        "actionOffer": "Publish a trip",
+        "actionDirection": "Trips {from} → {to}",
+        "allTitle": "All routes",
+        "legendArea": "dashed line — the area we cover"
+    },
+    "errorPage": {
+        "title": "Something broke along the way",
+        "text": "We already know about the error and are looking into it. Try again, it usually helps.",
+        "code": "Error code: {digest}",
+        "retry": "Try again",
+        "home": "Home"
+    },
+    "avatar": {
+        "title": "Profile photo",
+        "hint": "JPEG, PNG or WebP up to 5 MB. We crop a square from the centre.",
+        "upload": "Upload photo",
+        "replace": "Replace photo",
+        "remove": "Remove",
+        "saved": "Photo updated",
+        "removed": "Photo removed",
+        "badType": "Please use a JPEG, PNG or WebP image",
+        "tooLarge": "The photo is larger than {mb} MB"
+    },
+    "direction": {
+        "metaTitle": "Rideshare {from} — {to}: schedule and prices",
+        "metaDescription": "{count, plural, one {# trip} other {# trips}} {from} — {to} in the coming days, from {price} ₽ per seat. A fair price based on fuel costs and a pickup point that suits you.",
+        "metaDescriptionEmpty": "Rideshare {from} — {to}: leave a request and we will let you know as soon as a driver is going your way.",
+        "notFound": "Direction not found",
+        "home": "Home",
+        "search": "Search",
+        "title": "Rideshare {from} — {to}",
+        "lead": "Drivers cover the {from} — {to} route every day. We search along its whole length, so you can also get in by the highway near the city: the driver’s detour and the price of your part are calculated right away.",
+        "statTrips": "{count, plural, one {# upcoming trip} other {# upcoming trips}}",
+        "statPrice": "from {price} per seat",
+        "statWay": "{distance} · about {duration} on the road",
+        "nearest": "Upcoming trips",
+        "empty": "There are no {from} — {to} trips right now. Leave a request and we will notify you as soon as a driver passes by.",
+        "toSearch": "Go to search",
+        "priceNote": "The price is an estimate: the exact one is calculated by the search once your pickup and drop-off points are known.",
+        "aboutTitle": "The {from} — {to} route: how to get there",
+        "aboutRoute": "The search looks at the geometry of the route, not just the start and end cities: if a driver takes the {from} — {to} route and passes by your village or district, you will see their trip. The pickup point is chosen where a car can conveniently stop: a fuel station, a bus stop or a rest area.",
+        "aboutPrice": "The seat price is a shared cost: fuel based on the car’s consumption and toll roads are split among everyone in the car, including the driver. A passenger pays for their part of the way and for the detour made for them.",
+        "otherTitle": "Other directions"
+    },
+    "og": {
+        "badge": "Central & NW Russia",
+        "title": "Rides that pass right by you",
+        "line1": "search along the route",
+        "line2": "fair price",
+        "tripBadge": "Trip",
+        "directionBadge": "Direction"
+    },
+    "searchRole": {
+        "label": "What are you looking for",
+        "passenger": "I need a ride",
+        "driver": "I need passengers",
+        "passengerHint": "Trips by drivers who pass by you",
+        "driverHint": "Passenger requests along your route",
+        "passengerShort": "A car",
+        "driverShort": "Riders"
+    },
+    "offerRole": {
+        "label": "What are you offering",
+        "driver": "I am driving",
+        "passenger": "I need a lift",
+        "driverHint": "Publish a trip: route, time and seat price",
+        "passengerHint": "Leave a request: drivers will see it on their route"
+    },
+    "offerWizard": {
+        "role": "Role",
+        "roleTitle": "What are you offering?",
+        "roleLead": "The steps differ by side: a driver picks the route, the car and the seat price, a passenger picks the route, the departure window and the wishes. You can come back and change this at any time.",
+        "steps": "Steps",
+        "step": "Step {n} of {total}",
+        "back": "Back",
+        "next": "Next",
+        "ahead": "What's next"
+    },
+    "driverSearch": {
+        "title": "Who you could pick up",
+        "intro": "Enter your route and day — we show passengers already waiting along the way.",
+        "signIn": "Sign in to see passengers",
+        "signInText": "Passenger requests are visible to signed-in drivers only.",
+        "found": "{count, plural, =0 {nobody along the way} one {# passenger along the way} other {# passengers along the way}}",
+        "empty": "Nobody is waiting along this route yet",
+        "emptyText": "Publish your trip — as soon as a passenger shows up, we will message them for you.",
+        "sortLabel": "Show first",
+        "sort": {
+            "fit": "Best fit",
+            "time": "Earliest on the way",
+            "price": "Largest contribution"
+        },
+        "best": "best fit on the way",
+        "window": "waiting from {from} to {to}",
+        "pickupAt": "{time} into the drive",
+        "offRoute": "{distance} off the route",
+        "onRoute": "right on the route",
+        "detour": "detour ≈ {distance}",
+        "together": "{distance} together",
+        "compensation": "≈ {price}",
+        "compensationHint": "An estimate: this is how much of your costs on this leg the passenger covers.",
+        "flexWindow": "flexible time",
+        "flexPlace": "ready to walk to the highway",
+        "rides": "{count, plural, =0 {no rides yet} one {# ride as a passenger} other {# rides as a passenger}}",
+        "invite": "Invite",
+        "inviteInto": "Invite to the {time} trip",
+        "invited": "Invitation sent",
+        "invitedText": "{name} gets a notification with the pickup point and the price. The booking still belongs to the passenger.",
+        "noTrip": "No trip on this day",
+        "createTrip": "Publish a trip",
+        "createTripHint": "Publish a trip along this route and passengers will be notified automatically.",
+        "open": "Open request",
+        "atStart": "at the very start"
+    },
+    "requestForm": {
+        "title": "Leave a ride request",
+        "lead": "Drivers routing past you will see the request, and we will message you ourselves as soon as somebody is going your way.",
+        "route": "Route",
+        "when": "When",
+        "window": "Departure window",
+        "notBefore": "Not before",
+        "notAfter": "Not after",
+        "seatsAndNote": "Seats and notes",
+        "comment": "What the driver should know",
+        "commentHint": "Luggage, pets, a convenient pickup spot. Optional.",
+        "estimateTitle": "Price guide",
+        "estimateText": "{distance}, about {duration} on the road. That is what this drive costs a driver per seat.",
+        "estimateRange": "usually {min} — {max}",
+        "estimateNote": "Neither you nor we set the price: it comes from fuel use and toll roads and is split between everybody in the car, the driver included.",
+        "estimateEmpty": "Pick both points and we will show what the drive costs.",
+        "flexTitle": "What improves your chances",
+        "flexText": "A wider window and a willingness to walk to the highway mean a smaller detour for the driver — and a higher place in their list. A seat cannot be bought with a surcharge.",
+        "submit": "Leave request",
+        "windowOrder": "The end of the window must be later than its start",
+        "day": "Day",
+        "needRoute": "Pick where you need to go from and to.",
+        "alreadyTitle": "Drivers already going your way that day: {count}",
+        "alreadyText": "Booking beats waiting: the driver confirms the seat and we work out the pickup point.",
+        "alreadyCta": "See the trips",
+        "notes": {
+            "luggage": "Hand luggage only",
+            "walk": "Happy to walk to the highway",
+            "child": "Travelling with a child",
+            "pet": "Pet in a carrier"
+        }
+    },
+    "admin": {
+        "title": "Admin",
+        "staffOnly": "Staff only",
+        "staffOnlyHint": "If you need access for work, ask an administrator to grant you a role.",
+        "signedAs": "Signed in as {name}",
+        "lockNow": "Lock admin",
+        "locked": "Admin is locked",
+        "lockedHint": "Enter the six-digit code from your authenticator app. The lock closes itself after 15 minutes of inactivity.",
+        "code": "Code from the app",
+        "open": "Unlock",
+        "setupTitle": "Set up an authenticator",
+        "setupHint": "A password is not enough here: this area holds other people's messages and personal data. A one-time code from an app (Google Authenticator, 1Password, Aegis) is required.",
+        "setupPassword": "Confirm your password",
+        "setupStart": "Get the key",
+        "setupKey": "Enter this key in the app manually",
+        "setupCopy": "Copy the key",
+        "setupCopied": "Key copied",
+        "setupConfirm": "Then type the code the app shows",
+        "setupDone": "Authenticator connected",
+        "skip": "Skip and sign in without a code",
+        "skipHint": "Site settings make the second factor optional. Connecting it is still worth it: the code protects other people's messages and personal data.",
+        "nav": {
+            "dashboard": "Overview",
+            "logs": "Logs",
+            "audit": "Audit",
+            "users": "People",
+            "content": "Content",
+            "system": "Maintenance"
+        },
+        "roles": {
+            "user": "User",
+            "support": "Support",
+            "admin": "Administrator"
+        },
+        "levels": {
+            "debug": "Debug",
+            "info": "Info",
+            "notice": "Notice",
+            "warning": "Warning",
+            "error": "Error",
+            "critical": "Critical",
+            "alert": "Alert",
+            "emergency": "Emergency"
+        },
+        "channels": {
+            "http": "Requests",
+            "app": "Application",
+            "auth": "Sign-in",
+            "audit": "Audit",
+            "worker": "Worker",
+            "scheduler": "Scheduler",
+            "security": "Security"
+        },
+        "dashboard": {
+            "cards": {
+                "users": "People",
+                "trips": "Trips",
+                "bookings": "Bookings",
+                "requests": "Ride requests",
+                "messages": "Messages",
+                "reviews": "Reviews"
+            },
+            "week": "this week",
+            "total": "{value} in total",
+            "noChange": "same as a week ago",
+            "activity": "What happened",
+            "days": "{count, plural, one {# day} other {# days}}",
+            "live": "Right now",
+            "liveItems": {
+                "online": "Online",
+                "in_progress": "On the road",
+                "published": "Published",
+                "pending": "Awaiting confirmation",
+                "open_requests": "Open requests",
+                "sos": "Alerts in 24 h",
+                "blocked": "Blocked"
+            },
+            "funnel": "The path to a ride",
+            "funnelHint": "Searches and views come from the request log, bookings from the database.",
+            "funnelSteps": {
+                "searches": "Searches",
+                "views": "Opened a trip",
+                "bookings": "Booked",
+                "confirmed": "Confirmed"
+            },
+            "conversion": "{value}% of the first step",
+            "traffic": "Load over 24 hours",
+            "trafficHint": "Requests per hour; red marks server errors.",
+            "p95": "95th percentile: {value} ms",
+            "directions": "Popular routes",
+            "slow": "Slowest paths",
+            "errorsTop": "Frequent errors",
+            "auditTop": "Staff actions this week",
+            "logs": "Logs",
+            "logsRows": "{value} records",
+            "logsErrors": "{value} errors in 24 h",
+            "logsSize": "takes {value}",
+            "empty": "Nothing yet",
+            "count": "{value} times",
+            "ms": "{value} ms",
+            "funnelSince": "From {date} — the period the log covers."
+        },
+        "logs": {
+            "title": "Event log",
+            "search": "Search messages and paths",
+            "level": "Level",
+            "levelFrom": "{name} and above",
+            "channel": "Channel",
+            "any": "Any",
+            "period": "Period",
+            "periods": {
+                "1h": "Hour",
+                "24h": "24 h",
+                "7d": "Week",
+                "30d": "Month"
+            },
+            "more": "More filters",
+            "user": "Person ID",
+            "request": "Request ID",
+            "ip": "IP address",
+            "status": "Response code",
+            "statusHint": "4 means all 4xx, 404 only those",
+            "reset": "Reset",
+            "live": "Live tail",
+            "export": "Export CSV",
+            "found": "Found {value}{more, select, yes {+} other {}}",
+            "empty": "No records match",
+            "loadMore": "Show more",
+            "details": "Log record",
+            "trace": "Request trail",
+            "traceHint": "Every record with the same request id",
+            "copy": "Copy",
+            "copied": "Copied",
+            "context": "Details",
+            "duration": "{value} ms",
+            "openUser": "Open person",
+            "histogram": "When it happened",
+            "columns": {
+                "time": "Time",
+                "channel": "Channel",
+                "message": "Event",
+                "status": "Response",
+                "request": "Request"
+            }
+        },
+        "audit": {
+            "title": "Audit trail",
+            "hint": "Every staff action, including looking at personal data. These records are not removed by log retention.",
+            "action": "Action",
+            "actor": "Who",
+            "subject": "Subject",
+            "reason": "Reason",
+            "when": "When",
+            "empty": "No actions yet",
+            "filterAction": "Filter by action",
+            "actions": {
+                "admin_unlock": "Admin unlocked",
+                "admin_unlock_failed": "Wrong code on unlock",
+                "admin_unlock_skipped": "Sign-in without a second factor",
+                "admin_2fa_enabled": "Authenticator connected",
+                "user_view": "Opened a person",
+                "user_report": "Issued a report",
+                "user_messages": "Viewed messages",
+                "user_role": "Role changed",
+                "user_block": "Blocked",
+                "user_unblock": "Unblocked",
+                "user_logout": "Signed out everywhere",
+                "trip_cancel": "Trip removed",
+                "review_delete": "Review deleted",
+                "logs_export": "Log export",
+                "logs_prune": "Log cleanup",
+                "settings_save": "Setting changed",
+                "fuel_save": "Fuel price",
+                "broadcast": "Announcement",
+                "safety_view": "Viewed alerts"
+            }
+        },
+        "users": {
+            "title": "People",
+            "search": "Name, email or phone",
+            "role": "Role",
+            "all": "All",
+            "staff": "Staff",
+            "blocked": "Blocked",
+            "sort": "Sort",
+            "sorts": {
+                "created": "By sign-up",
+                "seen": "By last visit",
+                "name": "By name",
+                "trips": "By trips"
+            },
+            "columns": {
+                "person": "Person",
+                "role": "Role",
+                "joined": "Signed up",
+                "seen": "Last seen",
+                "activity": "Activity"
+            },
+            "never": "never",
+            "found": "{count, plural, one {# person} other {# people}}",
+            "empty": "Nobody found",
+            "prev": "Back",
+            "next": "Next",
+            "tripsShort": "{value} trips",
+            "bookingsShort": "{value} bookings"
+        },
+        "user": {
+            "back": "To the list",
+            "blocked": "Blocked {when}",
+            "blockedReason": "Reason: {reason}",
+            "account": "Account",
+            "email": "Email",
+            "phone": "Phone",
+            "birth": "Year of birth",
+            "locale": "Language",
+            "joined": "Signed up",
+            "seen": "Last visit",
+            "sessions": "Active sessions",
+            "totp": "Second factor",
+            "totpOn": "connected",
+            "totpOff": "none",
+            "counters": "Activity",
+            "block": "Block",
+            "unblock": "Unblock",
+            "blockTitle": "Block the account",
+            "blockHint": "The person will not be able to sign in and all their sessions will close. The reason is kept in the audit trail and shown to them on sign-in.",
+            "role": "Change role",
+            "roleTitle": "Staff role",
+            "roleHint": "Support can look at logs and people, an administrator can also change things. Changing a role closes all of that person's sessions.",
+            "logout": "Sign out everywhere",
+            "logoutDone": "Sessions closed: {count}",
+            "report": "Report",
+            "reportTitle": "Report on a person",
+            "reportHint": "Everything the service stores about this person. The action goes into the audit trail together with the reason.",
+            "messages": "Messages",
+            "messagesTitle": "Message contents",
+            "messagesHint": "The most sensitive data in the service. Administrators only, always with an audit record.",
+            "reason": "Reason",
+            "reasonPlaceholder": "For example: request no. 12-345 of 21.09.2026",
+            "confirm": "Confirm",
+            "cancel": "Cancel",
+            "nothing": "No records",
+            "tabs": {
+                "trips": "Trips",
+                "bookings": "Bookings",
+                "requests": "Requests",
+                "cars": "Cars",
+                "reviews": "Reviews",
+                "chats": "Chats",
+                "logins": "Sign-ins",
+                "addresses": "Addresses",
+                "safety": "Alerts"
+            },
+            "print": "Print",
+            "close": "Close",
+            "generated": "Generated {when}",
+            "issuedTo": "Issued by: {name} ({email})",
+            "reportReason": "Reason: {reason}",
+            "reportTitleFull": "Report on a user of Poputno",
+            "section": {
+                "account": "Account details",
+                "trips": "Trips as a driver",
+                "bookings": "Trips as a passenger",
+                "requests": "Ride requests",
+                "cars": "Vehicles",
+                "reviews": "Reviews received",
+                "chats": "Chats (no contents)",
+                "logins": "Sign-ins",
+                "addresses": "IP addresses used",
+                "safety": "Emergency button presses"
+            },
+            "addressColumns": {
+                "ip": "Address",
+                "count": "Requests",
+                "first": "First seen",
+                "last": "Last seen"
+            },
+            "chatColumns": {
+                "route": "Trip",
+                "messages": "Messages",
+                "files": "Files",
+                "first": "Started",
+                "last": "Last"
+            },
+            "messageColumns": {
+                "when": "When",
+                "who": "Who",
+                "route": "Trip",
+                "text": "Message"
+            },
+            "attachment": "file: {name}",
+            "retention": "Sign-in records are kept for {days} days — earlier ones are deleted automatically.",
+            "blockedLabel": "Blocked"
+        },
+        "content": {
+            "title": "Content",
+            "tabs": {
+                "trips": "Trips",
+                "reviews": "Reviews",
+                "safety": "Alerts"
+            },
+            "search": "Route or driver name",
+            "status": "Status",
+            "any": "Any",
+            "columns": {
+                "route": "Route",
+                "driver": "Driver",
+                "departure": "Departure",
+                "status": "Status",
+                "seats": "Seats",
+                "bookings": "Bookings"
+            },
+            "cancel": "Remove",
+            "cancelTitle": "Remove the trip",
+            "cancelHint": "Bookings will be cancelled; passengers and the driver get a notification with the reason.",
+            "cancelDone": "Trip removed, passengers notified: {count}",
+            "lowOnly": "Only 1–2 stars",
+            "reviewSearch": "Review text or name",
+            "about": "about",
+            "by": "by",
+            "delete": "Delete",
+            "deleteTitle": "Delete the review",
+            "deleteHint": "The text is kept in the audit trail: otherwise a dispute about what was written cannot be settled.",
+            "deleted": "Review deleted",
+            "safetyHint": "Emergency button presses over 30 days. The list contains phone numbers, so opening it is audited.",
+            "safetyEmpty": "No alerts",
+            "openTrip": "Trip",
+            "openMap": "On the map",
+            "empty": "Nothing found",
+            "reason": "Reason",
+            "confirm": "Confirm",
+            "cancelAction": "Cancel"
+        },
+        "system": {
+            "title": "Maintenance",
+            "services": "Services",
+            "ok": "up",
+            "fail": "not responding",
+            "tables": "Database tables",
+            "tableColumns": {
+                "name": "Table",
+                "rows": "Rows",
+                "size": "Size"
+            },
+            "rowsApprox": "≈ {value}",
+            "logs": "Logs",
+            "logsRows": "Records",
+            "logsSize": "Size",
+            "logsOldest": "Earliest",
+            "logsErrors": "Errors in 24 h",
+            "prune": "Clean up by retention",
+            "pruned": "Records removed: {count}",
+            "settings": "Settings",
+            "settingsHint": "Applied on the fly, with no restart and no server access.",
+            "keys": {
+                "logs_level": "What to write to the log",
+                "logs_retention_days": "Keep logs, days",
+                "signup_enabled": "Sign-up is open",
+                "maintenance_enabled": "Maintenance mode",
+                "maintenance_message": "Message for visitors"
+            },
+            "hints": {
+                "logs_level": "This level and everything more important. Debug is for an investigation: there will be many times more records.",
+                "logs_retention_days": "Old records are removed by the scheduler once an hour.",
+                "signup_enabled": "Turns off new accounts — in case of a bot flood.",
+                "maintenance_enabled": "Reading works, changes answer 503. Staff are unaffected.",
+                "maintenance_message": "Shown inside the error text."
+            },
+            "save": "Save",
+            "saved": "Saved",
+            "fuel": "Fuel prices",
+            "fuelHint": "The basis of the cost estimate: seat prices are derived from them.",
+            "fuelPrice": "₽ per litre or kWh",
+            "updated": "updated {when}",
+            "broadcast": "Announcement",
+            "broadcastHint": "Goes to the bell of every non-blocked person. It cannot be recalled.",
+            "broadcastTitle": "Title",
+            "broadcastBody": "Text",
+            "broadcastLink": "Link (optional)",
+            "send": "Send",
+            "sent": "Announcement delivered to: {count}",
+            "confirmSend": "Send the announcement to everyone?",
+            "adminOnly": "Administrators only"
+        }
+    }
+}

@@ -1,0 +1,6 @@
+node_modules
+.next
+# Локальные настройки для запуска без docker: в образе переменные приходят
+# от docker compose, а собранная с чужим адресом API страница была бы ошибкой.
+.env
+tsconfig.tsbuildinfo
