@@ -1,0 +1,37 @@
+# Разработка (APP_ENV=dev): исходники с диска поверх кода в образе, поэтому
+# правки видны без пересборки — Next обновляет страницу сам, PHP-FPM
+# перечитывает файлы через ~2 с, realtime перезапускается (node --watch).
+# Зависимости (vendor, node_modules) и кэш сборки остаются из образа:
+# анонимный том поверх бинд-монта, иначе их затёр бы каталог с диска.
+
+services:
+    frontend:
+        volumes:
+            - ./frontend:/app
+            - /app/node_modules
+            - /app/.next
+
+    migrate:
+        volumes:
+            - ./api:/var/www/api
+            - /var/www/api/vendor
+
+    api:
+        volumes:
+            - ./api:/var/www/api
+            - /var/www/api/vendor
+
+    worker:
+        volumes:
+            - ./api:/var/www/api
+            - /var/www/api/vendor
+
+    scheduler:
+        volumes:
+            - ./api:/var/www/api
+            - /var/www/api/vendor
+
+    realtime:
+        volumes:
+            - ./realtime:/app
+            - /app/node_modules

@@ -1,0 +1,11 @@
+# Данные OSM и граф Valhalla — сотни мегабайт, собираются скриптом
+/data/
+
+.env
+.DS_Store
+node_modules/
+.next/
+vendor/
+*.log
+.phpunit.cache/
+.phpstan.cache/

@@ -1,0 +1,267 @@
+# «Попутно» — стенд целиком: запускается одной командой, внешняя
+# инфраструктура не нужна.
+#
+# Настройки:  cp .env.example .env        (адреса, пароли, порты — только там)
+# Данные:     ./scripts/prepare-osm.sh    (один раз, ~1.5 ГБ выгрузок OSM)
+# Запуск:     docker compose up -d --build
+# Импорт OSM в базу: docker compose exec api bin/console osm:import
+#
+# Режим — APP_ENV в .env. prod собирает продакшен-сборки и запускает их,
+# dev — dev-серверы с исходниками с диска. Этот файл общий для обоих, а
+# различия лежат в docker-compose.{dev,prod}.yml: нужный подключает
+# COMPOSE_FILE из того же .env. У образов в теге режим (poputno-api:prod),
+# поэтому переключение туда и обратно не пересобирает то, что уже собрано.
+#
+# Схема базы догоняет код сама: сервис migrate применяет миграции при
+# каждом запуске, и api стартует только после него.
+#
+# Значений здесь нет намеренно: всё приходит из .env, поэтому стенд
+# перенастраивается без правки файлов проекта.
+
+name: poputno
+
+x-api-env: &api-env
+    APP_ENV: ${APP_ENV}
+    APP_URL: ${APP_URL}
+    DB_HOST: ${DB_HOST}
+    DB_PORT: ${DB_PORT}
+    DB_NAME: ${DB_NAME}
+    DB_USER: ${DB_USER}
+    DB_PASSWORD: ${DB_PASSWORD}
+    REDIS_URL: ${REDIS_URL}
+    # Адрес брокера собирается из тех же логина и пароля, что у самого RabbitMQ.
+    RABBITMQ_URL: amqp://${RABBITMQ_USER}:${RABBITMQ_PASSWORD}@rabbitmq:5672
+    REALTIME_URL: ${REALTIME_URL}
+    VALHALLA_URL: ${VALHALLA_URL}
+    PHOTON_URL: ${PHOTON_URL}
+    OPEN_METEO_URL: ${OPEN_METEO_URL}
+    SMTP_HOST: ${SMTP_HOST}
+    SMTP_PORT: ${SMTP_PORT}
+    MAIL_FROM: ${MAIL_FROM}
+    MEDIA_DIR: ${MEDIA_DIR}
+    SESSION_TTL_DAYS: ${SESSION_TTL_DAYS}
+    AUTH_LOGIN_FAILS: ${AUTH_LOGIN_FAILS}
+    AUTH_LOGIN_IP_FAILS: ${AUTH_LOGIN_IP_FAILS}
+    AUTH_LOGIN_WINDOW_MIN: ${AUTH_LOGIN_WINDOW_MIN}
+    ADMIN_2FA_OPTIONAL: ${ADMIN_2FA_OPTIONAL}
+
+# Один образ на api, worker, scheduler и миграции: доменный код у них общий.
+x-api-build: &api-build
+    context: ./api
+    dockerfile: ../docker/api.Dockerfile
+    target: ${APP_ENV}
+
+# PHP-сервисы стартуют, когда база, кэш и брокер уже отвечают, а схема
+# обновлена: иначе первые секунды после запуска сыпались бы ошибками.
+x-api-depends: &api-depends
+    postgres:
+        condition: service_healthy
+    redis:
+        condition: service_healthy
+    rabbitmq:
+        condition: service_healthy
+    migrate:
+        condition: service_completed_successfully
+
+services:
+    nginx:
+        image: nginx:alpine
+        restart: unless-stopped
+        ports:
+            - "${HTTP_PORT}:80"
+        volumes:
+            - ./docker/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+            # Загруженные фото отдаёт nginx напрямую, мимо PHP.
+            - media:${MEDIA_DIR}:ro
+        depends_on:
+            - frontend
+            - api
+            - realtime
+        healthcheck:
+            # Сквозная проверка: nginx → php-fpm → ответ приложения.
+            test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/healthz"]
+            interval: 30s
+            timeout: 5s
+            retries: 3
+
+    frontend:
+        build:
+            context: ./frontend
+            dockerfile: ../docker/frontend.Dockerfile
+            target: ${APP_ENV}
+            args:
+                SITE_URL: ${SITE_URL}
+        image: poputno-frontend:${APP_ENV}
+        restart: unless-stopped
+        environment:
+            # Серверные компоненты ходят в API изнутри сети, мимо браузера.
+            API_INTERNAL_URL: ${API_INTERNAL_URL}
+            # Публичный адрес: из него canonical, hreflang, sitemap и Open Graph.
+            SITE_URL: ${SITE_URL}
+            NEXT_TELEMETRY_DISABLED: "1"
+        healthcheck:
+            test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:3000/robots.txt"]
+            interval: 30s
+            timeout: 10s
+            retries: 3
+            # dev-серверу нужно время на первую компиляцию.
+            start_period: 120s
+
+    # Разовый запуск: применить миграции и выйти.
+    migrate:
+        build: *api-build
+        image: poputno-api:${APP_ENV}
+        command: ["vendor/bin/phinx", "migrate"]
+        environment: *api-env
+        depends_on:
+            postgres:
+                condition: service_healthy
+
+    api:
+        build: *api-build
+        image: poputno-api:${APP_ENV}
+        restart: unless-stopped
+        environment: *api-env
+        volumes:
+            - media:${MEDIA_DIR}
+            # Выгрузки OSM — для bin/console osm:import (scripts/setup.sh).
+            - ./data/osm:/data/osm:ro
+        depends_on: *api-depends
+        healthcheck:
+            # php-fpm принимает соединения — дальше проверяет nginx.
+            test: ["CMD", "php", "-r", "exit(@fsockopen('127.0.0.1', 9000) ? 0 : 1);"]
+            interval: 30s
+            timeout: 5s
+            retries: 3
+
+    # Потребитель RabbitMQ: матчинг запросов с новыми поездками, уведомления, письма.
+    worker:
+        build: *api-build
+        image: poputno-api:${APP_ENV}
+        command: ["php", "bin/console", "worker"]
+        restart: unless-stopped
+        environment: *api-env
+        depends_on: *api-depends
+
+    # Раз в минуту: переводы статусов поездок, истечение запросов, напоминания.
+    scheduler:
+        build: *api-build
+        image: poputno-api:${APP_ENV}
+        command: ["php", "bin/console", "scheduler"]
+        restart: unless-stopped
+        environment: *api-env
+        depends_on: *api-depends
+
+    # Socket.io: чат, живой трекинг, SOS. За ним nginx проксирует /socket.io/.
+    realtime:
+        build:
+            context: ./realtime
+            dockerfile: ../docker/realtime.Dockerfile
+            target: ${APP_ENV}
+        image: poputno-realtime:${APP_ENV}
+        restart: unless-stopped
+        environment:
+            PORT: ${REALTIME_PORT}
+            REDIS_URL: ${REDIS_URL}
+            DATABASE_URL: postgres://${DB_USER}:${DB_PASSWORD}@${DB_HOST}:${DB_PORT}/${DB_NAME}
+            API_INTERNAL_URL: ${API_INTERNAL_URL}
+            # Сокет принимает только страницы нашего же сайта.
+            CORS_ORIGIN: ${APP_URL}
+        depends_on:
+            redis:
+                condition: service_healthy
+            postgres:
+                condition: service_healthy
+        healthcheck:
+            test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:${REALTIME_PORT}/healthz"]
+            interval: 30s
+            timeout: 5s
+            retries: 3
+
+    postgres:
+        # Мультиархитектурная сборка от сопровождающего образов PostGIS:
+        # у postgis/postgis нет arm64 (Apple Silicon).
+        image: imresamu/postgis:17-3.5-alpine
+        restart: unless-stopped
+        environment:
+            POSTGRES_DB: ${DB_NAME}
+            POSTGRES_USER: ${DB_USER}
+            POSTGRES_PASSWORD: ${DB_PASSWORD}
+        ports:
+            # Только с этой машины: наружу база не смотрит.
+            - "127.0.0.1:${DB_LOCAL_PORT}:5432"
+        volumes:
+            - postgres:/var/lib/postgresql/data
+        healthcheck:
+            test: ["CMD", "pg_isready", "-U", "${DB_USER}", "-d", "${DB_NAME}"]
+            interval: 5s
+            timeout: 5s
+            retries: 20
+
+    redis:
+        image: redis:8-alpine
+        restart: unless-stopped
+        volumes:
+            - redis:/data
+        healthcheck:
+            test: ["CMD", "redis-cli", "ping"]
+            interval: 5s
+            timeout: 3s
+            retries: 20
+
+    rabbitmq:
+        image: rabbitmq:4-management-alpine
+        restart: unless-stopped
+        environment:
+            RABBITMQ_DEFAULT_USER: ${RABBITMQ_USER}
+            RABBITMQ_DEFAULT_PASS: ${RABBITMQ_PASSWORD}
+        ports:
+            - "127.0.0.1:${RABBITMQ_UI_PORT}:15672"
+        volumes:
+            - rabbitmq:/var/lib/rabbitmq
+        healthcheck:
+            test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"]
+            interval: 10s
+            timeout: 10s
+            retries: 20
+            start_period: 20s
+
+    # Граф дорог ЦФО+СЗФО. Первый запуск собирает тайлы из data/valhalla/region.osm.pbf
+    # (десятки минут); дальше грузится из готового valhalla_tiles.tar за секунды.
+    # Его готовности никто не ждёт: первая сборка графа идёт десятки минут, и
+    # держать всё это время закрытым весь сайт незачем.
+    valhalla:
+        image: ghcr.io/valhalla/valhalla-scripted:latest
+        restart: unless-stopped
+        environment:
+            serve_tiles: "True"
+            use_tiles_ignore_pbf: "True"
+            build_elevation: "False"
+            build_admins: "True"
+            build_time_zones: "True"
+            build_tar: "True"
+            # Меньше потоков — меньше пик памяти при сборке тайлов.
+            server_threads: "4"
+        ports:
+            - "127.0.0.1:${VALHALLA_LOCAL_PORT}:8002"
+        volumes:
+            - ./data/valhalla:/custom_files
+        healthcheck:
+            test: ["CMD", "curl", "-sf", "-o", "/dev/null", "http://127.0.0.1:8002/status"]
+            interval: 30s
+            timeout: 5s
+            retries: 3
+            start_period: 60s
+
+    # Почта стенда: письма никуда не уходят, их видно в веб-интерфейсе.
+    mailpit:
+        image: axllent/mailpit:latest
+        restart: unless-stopped
+        ports:
+            - "127.0.0.1:${MAILPIT_PORT}:8025"
+
+volumes:
+    postgres:
+    redis:
+    rabbitmq:
+    media:

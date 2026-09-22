@@ -1,0 +1,38 @@
+# Боевой режим (APP_ENV=prod): образы самодостаточны — код внутри, с диска
+# ничего не подмешивается, поэтому после правок нужна пересборка:
+# docker compose up -d --build.
+#
+# Журналы контейнеров ограничены по размеру: стенд, который неделями
+# крутится до защиты, не должен съесть диск.
+
+x-logging: &logging
+    driver: json-file
+    options:
+        max-size: "10m"
+        max-file: "3"
+
+services:
+    nginx:
+        logging: *logging
+    frontend:
+        logging: *logging
+    migrate:
+        logging: *logging
+    api:
+        logging: *logging
+    worker:
+        logging: *logging
+    scheduler:
+        logging: *logging
+    realtime:
+        logging: *logging
+    postgres:
+        logging: *logging
+    redis:
+        logging: *logging
+    rabbitmq:
+        logging: *logging
+    valhalla:
+        logging: *logging
+    mailpit:
+        logging: *logging
