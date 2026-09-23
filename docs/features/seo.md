@@ -3,6 +3,8 @@
 > По запросу «попутка Москва Тверь» человек должен попадать на список поездок,
 > а не на пустую форму поиска.
 
+![Страница направления «Москва — Тверь»](../images/route-page.webp)
+
 Код: `api/src/Domain/Seo/Directions.php`, `frontend/src/i18n/seo.ts`,
 `frontend/src/app/[locale]/routes/[from]/[to]`, `app/sitemap.ts`,
 `app/robots.ts`.

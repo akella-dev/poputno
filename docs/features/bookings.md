@@ -4,6 +4,8 @@
 > под блокировкой строки поездки: два клика подряд не продадут одно место
 > дважды.
 
+![Водитель: запрос попутчика с точкой посадки, крюком и ценой](../images/booking.webp)
+
 Код: `api/src/Domain/Bookings` (`BookingService`, `Bookings`),
 `api/src/Domain/Trips/RouteRebuilder`, `api/src/Domain/Reviews`.
 

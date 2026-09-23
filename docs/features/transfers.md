@@ -4,6 +4,8 @@
 > кто-то — Москва → Тверь: сервис склеивает их в одно путешествие и проверяет,
 > что пересадка реальна.
 
+![Прямых поездок нет — вариант с пересадками через Москву](../images/transfers.webp)
+
 Код: `api/src/Domain/Transfers` (`TransferPlanner`, `ConnectionScan`,
 `Connection`), действие `GET /api/v1/search/transfers`, интерфейс —
 `frontend/src/components/search/journey-card.tsx`.

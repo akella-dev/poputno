@@ -4,6 +4,8 @@
 > показывает не только имя: возраст, о себе, привычки в дороге, сколько поездок
 > позади и что о человеке писали другие.
 
+![Публичный профиль: привычки в дороге и отзывы](../images/profile.webp)
+
 Код: `api/src/Domain/Users` (`Users`, `Avatars`), `api/src/Domain/Cars`,
 `api/src/Domain/Reviews`, интерфейс — `frontend/src/app/[locale]/me` и
 `components/me`, `components/profile-view.tsx`.
