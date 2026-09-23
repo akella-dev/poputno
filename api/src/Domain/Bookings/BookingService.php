@@ -154,7 +154,8 @@ final readonly class BookingService
             email: true,
         );
         $this->closeMatchingRequests((string) $booking['passenger_id'], (string) $booking['trip_id']);
-        $this->realtime->emit(['trip:' . $booking['trip_id']], 'booking.changed', ['trip_id' => $booking['trip_id']]);
+        // Пока бронь ждала ответа, пассажира не пускали в комнату поездки — о решении он узнаёт в своей.
+        $this->realtime->emit(['trip:' . $booking['trip_id'], 'user:' . $booking['passenger_id']], 'booking.changed', ['trip_id' => $booking['trip_id']]);
     }
 
     public function reject(string $bookingId, string $driverId): void
@@ -173,7 +174,7 @@ final readonly class BookingService
             ['route' => "{$booking['origin_label']} → {$booking['dest_label']}"],
             '/search',
         );
-        $this->realtime->emit(['trip:' . $booking['trip_id']], 'booking.changed', ['trip_id' => $booking['trip_id']]);
+        $this->realtime->emit(['trip:' . $booking['trip_id'], 'user:' . $booking['passenger_id']], 'booking.changed', ['trip_id' => $booking['trip_id']]);
     }
 
     /** Отмена пассажиром: подтверждённое место возвращается, маршрут водителя перестраивается. */
